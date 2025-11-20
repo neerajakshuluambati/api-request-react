@@ -1,0 +1,104 @@
+/* --- Main Footer Styles --- */
+.main-footer {
+  background-color: #343a40; /* Dark background */
+  color: #adb5bd; /* Light gray text */
+  padding-top: 50px;
+  border-top: 4px solid #007bff; /* Primary color accent line */
+  font-family: Arial, sans-serif;
+}
+
+/* --- Content Layout (Using Flexbox for responsiveness) --- */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap; /* Allows sections to wrap on smaller screens */
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px; /* Padding for the sides and bottom */
+}
+
+.footer-section {
+  flex: 1; /* Allows sections to grow */
+  min-width: 200px; /* Minimum width before wrapping */
+  margin: 20px 10px;
+}
+
+/* --- Headings and Text --- */
+.footer-section h3, .footer-section h4 {
+  color: #f8f9fa; /* White/Light text for headings */
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-section p {
+  font-size: 0.9em;
+  line-height: 1.6;
+}
+
+/* --- Links (Quick Links & Support) --- */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li {
+  margin-bottom: 8px;
+}
+
+.footer-section a {
+  color: #adb5bd;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 0.9em;
+}
+
+.footer-section a:hover {
+  color: #007bff; /* Primary color on hover */
+}
+
+/* --- Social Links --- */
+.social-links a {
+  display: inline-block;
+  color: #f8f9fa;
+  font-size: 1.2em;
+  margin-right: 15px;
+  border: 1px solid #495057;
+  padding: 8px;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  text-align: center;
+}
+
+.social-links a:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* --- Copyright Bottom Bar --- */
+.footer-bottom {
+  text-align: center;
+  padding: 15px 20px;
+  background-color: #212529; /* Slightly darker background */
+  font-size: 0.8em;
+  color: #6c757d;
+}
+
+/* --- Media Query for Smaller Screens (e.g., Mobile) --- */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    padding: 0 15px 30px;
+  }
+
+  .footer-section {
+    margin: 15px 0;
+    min-width: 100%;
+  }
+
+  .brand-info {
+    border-bottom: 1px solid #495057;
+    padding-bottom: 20px;
+  }
+}

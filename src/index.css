@@ -1,0 +1,21 @@
+body, html {
+  /* Hides any horizontal overflow that exceeds the viewport width */
+  overflow-x: hidden; 
+  /* Also a good practice to ensure no default margins push content */
+  margin: 0; 
+  padding: 0;
+}
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.container{
+  width: 100vw;
+  min-height: 100vh;
+  background: #ced8ff;
+}
+.container.dark{
+  background: #222;
+}

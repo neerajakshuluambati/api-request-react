@@ -1,0 +1,66 @@
+.image-fetcher-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #f4f4f9;
+  min-height: 100vh;
+}
+
+.fetch-button {
+  padding: 12px 25px;
+  font-size: 1.1em;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  margin-bottom: 30px;
+}
+
+.fetch-button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.fetch-button:disabled {
+  background-color: #a8c1e2;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: red;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.placeholder-text {
+    font-size: 1.1em;
+    color: #6c757d;
+}
+
+/* Image Grid Styling */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.image-card {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.image-card:hover {
+    transform: translateY(-5px);
+}
+
+.random-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
